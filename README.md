@@ -1,16 +1,19 @@
-# flutter_wallet_app
+# Wallet Flow App
 
-A new Flutter project.
+A simple wallet app written in flutter. This project demonstrates the use of clean architecture, service locator using get_it and BloC design pattern.
 
-## Getting Started
+## File Structure
 
-This project is a starting point for a Flutter application.
+lib/shared (common classes)
 
-A few resources to get you started if this is your first Flutter project:
+lib/wallet/data (Repository)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+src/wallet/domain (Use Case and Model)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+src/wallet/presentation (View, State and Cubit)
+
+## Testing
+
+1. Run the wallet system server
+2. Update the base URL in wallet_injection.dart
+3. Run the app.
